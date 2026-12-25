@@ -162,7 +162,7 @@
             compatible = "zmk,behavior-macro";
             label = "tog_game_on";
             #binding-cells = <0>;
-            bindings = <&rgb_ug RGB_COLOR_HSB(0,100,50) &to 6>; // &amc AM_OFF 
+            bindings = <&rgb_ug RGB_COLOR_HSB(0,100,50) &to 0>; // &amc AM_OFF 
         };
 
         tog_game_off: tog_game_off {
@@ -248,7 +248,7 @@
         combo_gaming_toggle {
             timeout-ms = <50>;
             key-positions = <49 55 54>;
-            bindings = <&tog GAMING>;
+            bindings = <&tog 3>;
         };
 
         bt_clr_cmb {
@@ -359,6 +359,19 @@
 &trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans     &trans     &trans     &trans  &trans
                         &trans  &trans  &trans    &mkp MB4  &mkp MB5
                                 &trans  &trans    &trans
+            >;
+        };
+
+        gaming+mouse {
+            label = "MAMING";
+            display-name = "Gaming";
+            bindings = <
+&kp ESC       &kp GRAVE         &kp N1  &kp N2     &kp N3  &kp N4    &kp N5     &kp N6     &kp N7     &kp N8     &kp N9      &kp N0
+&kp MINUS     &kp TAB           &kp Q   &kp W      &kp E   &kp R     &kp T      &kp Y      &kp U      &kp I      &kp O       &kp P
+&kp EQUAL     &caps_dance       &kp A   &kp S      &kp D   &kp F     &kp G      &mkp LCLK  &mkp MCLK  &mkp RCLK  &kp L       &kp SEMICOLON
+&kp LEFT_ALT  &kp LEFT_CONTROL  &kp Z   &kp X      &kp C   &kp V     &kp B      &kp N      &kp M      &kp COMMA  &kp PERIOD  &lt 4 BACKSPACE
+                                        &kp SPACE  &kp J   &kp K     &mkp MB4   &mkp MB5
+                                                   &kp H   &trans    &kp ENTER
             >;
         };
 
